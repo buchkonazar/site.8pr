@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Портфоліо — Ім’я Прізвище</title>
+<meta name="description" content="Персональний сайт-портфоліо студента: про мене, навички, проєкти та контакти.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eef2f6; --surface:#ffffff; --ink:#14213d; --muted:#51607a;
+  --line:#c9d3e0; --accent:#2f4bff; --accent-ink:#ffffff;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0f1829; --surface:#17233a; --ink:#e8eefb; --muted:#9db0cf;
+         --line:#2a3a58; --accent:#7f93ff; --accent-ink:#0f1829; }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Manrope",system-ui,sans-serif;line-height:1.65;font-size:1.05rem}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 1.5rem}
+
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:.9rem;padding-bottom:.9rem}
+.logo{font-family:"Unbounded",sans-serif;font-weight:800;text-decoration:none}
+nav a{margin-left:1.2rem;text-decoration:none;color:var(--muted);font-weight:600}
+nav a:hover{color:var(--accent)}
+
+.hero{padding:5rem 0 4rem}
+.hero h1{font-family:"Unbounded",sans-serif;font-weight:800;line-height:1.05;
+  font-size:clamp(2.4rem,9vw,5.5rem);margin:0 0 1.5rem;letter-spacing:-.02em}
+.hero p{max-width:34rem;color:var(--muted);font-size:1.2rem;margin:0 0 2rem}
+.btn{display:inline-block;padding:.8rem 1.4rem;border-radius:8px;font-weight:700;text-decoration:none;
+  background:var(--accent);color:var(--accent-ink);margin-right:.6rem}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.btn:hover{filter:brightness(1.1)}
+
+section{padding:3.5rem 0;border-top:1px solid var(--line)}
+h2{font-family:"Unbounded",sans-serif;font-size:1.6rem;margin:0 0 1.5rem}
+.about{display:grid;grid-template-columns:1fr 2fr;gap:2rem}
+.about p{margin:0 0 1rem;max-width:42rem}
+.photo{aspect-ratio:1;border-radius:12px;background:var(--surface);border:2px dashed var(--line);
+  display:grid;place-items:center;color:var(--muted);font-size:.9rem;text-align:center;padding:1rem}
+.photo img{width:100%;height:100%;object-fit:cover;border-radius:10px}
+
+.skills{display:flex;flex-wrap:wrap;gap:.6rem;padding:0;margin:0;list-style:none}
+.skills li{background:var(--surface);border:1px solid var(--line);padding:.45rem .95rem;border-radius:999px;font-weight:600}
+
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1.4rem;
+  display:flex;flex-direction:column}
+.card h3{margin:0 0 .5rem;font-size:1.15rem}
+.card p{margin:0 0 1rem;color:var(--muted);flex:1}
+.card a{font-weight:700;color:var(--accent);text-decoration:none}
+.card a:hover{text-decoration:underline}
+.tags{font-size:.85rem;color:var(--muted);margin-bottom:.8rem}
+
+.contacts{list-style:none;padding:0;margin:0 0 1.5rem}
+.contacts li{margin-bottom:.5rem}
+.contacts a{color:var(--accent);font-weight:600}
+
+footer{border-top:1px solid var(--line);padding:1.5rem 0;color:var(--muted);font-size:.9rem}
+
+@media (max-width:720px){
+  .about{grid-template-columns:1fr}
+  .photo{max-width:220px}
+  nav a{margin-left:.8rem;font-size:.95rem}
+  .hero{padding:3rem 0 2.5rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top">ІП</a>
+    <nav aria-label="Головне меню">
+      <a href="#about">Про мене</a>
+      <a href="#skills">Навички</a>
+      <a href="#contacts">Контакти</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+    <div class="hero">
+      <h1>Ім’я<br>Прізвище</h1>
+      <p>Студент спеціальності «Комп’ютерні науки». Створюю прості та зрозумілі веб-сторінки й вчуся робити їх краще.</p>
+      <a class="btn" href="#about">Про мене</a>
+      <a class="btn alt" href="#contacts">Написати мені</a>
+    </div>
+
+    <section id="about">
+      <h2>Про мене</h2>
+      <div class="about">
+        <div class="photo">
+          <img src="photo.jpg" alt="Моє фото">
+        </div>
+        <div>
+          <p>Мене звати Ім’я, мені 19 років, навчаюсь у [назва закладу освіти], [курс]. Цікавлюсь веброзробкою та хочу стати фронтенд-розробником.</p>
+          <p>У вільний час вивчаю нові технології, граю в шахи та подорожую. Люблю командні проєкти і завжди готовий вчитися.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Навички</h2>
+      <ul class="skills">
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>Адаптивна верстка</li>
+        <li>Git і GitHub</li>
+        <li>Figma</li>
+      </ul>
+    </section>
+
+    <section id="contacts">
+      <h2>Контакти</h2>
+      <ul class="contacts">
+        <li>Пошта: <a href="mailto:name@example.com">name@example.com</a></li>
+        <li>GitHub: <a href="https://github.com/your-username" target="_blank" rel="noopener">github.com/your-username</a></li>
+        <li>Telegram: <a href="https://t.me/your_username" target="_blank" rel="noopener">@your_username</a></li>
+      </ul>
+      <a class="btn" href="mailto:name@example.com">Написати листа</a>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">© <span id="year">2026</span> Ім’я Прізвище. Практична робота № 8.</div>
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
